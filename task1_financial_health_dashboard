@@ -1,0 +1,50 @@
+Sathva Technologies – Financial Health Dashboard
+
+Project Overview
+
+This project is a Financial Health Dashboard developed using Microsoft Power BI to analyze the financial performance of Sathva Technologies.
+
+The dashboard provides insights into revenue, expenses, profitability, cash flow and the company's financial position.
+
+Tools & Technologies
+
+- Microsoft Power BI
+- Power Query
+- DAX (Data Analysis Expressions)
+- Microsoft Excel
+
+Key Features
+
+- Total Revenue Analysis
+- Total Expenses Analysis
+- Gross Profit and Net Profit Tracking
+- Monthly Revenue vs Expenses Comparison
+- Monthly Cash Inflow vs Cash Outflow
+- Net Profit Trend Analysis
+- Assets vs Liabilities vs Equity Analysis
+- Interactive Monthly Filtering
+- Financial Summary Table
+
+Dataset
+
+The project uses sample financial data for January–December 2025.
+
+Note: The dataset is fictional and intended for educational and demonstration purposes.
+
+Skills Demonstrated
+
+- Data Cleaning and Transformation
+- Data Modelling
+- Creating Relationships
+- DAX Measures
+- Data Visualization
+- Financial Data Analysis
+- Dashboard Design
+
+Project Outcome
+
+Developed an interactive financial dashboard to help understand business financial performance and support data-driven decision-making.
+
+Author
+
+Pravallika Madagala
